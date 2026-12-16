@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("snakegame")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+18ab6099f545f97a49ac9abad38202b5b2b5d8ce")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e7a1103eb4108c1548f66e0ab4dc5ac1c4994fea")]
 [assembly: System.Reflection.AssemblyProductAttribute("snakegame")]
 [assembly: System.Reflection.AssemblyTitleAttribute("snakegame")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
