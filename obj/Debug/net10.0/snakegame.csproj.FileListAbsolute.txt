@@ -1,0 +1,15 @@
+C:\Users\admin\Desktop\snakegame\bin\Debug\net10.0\snakegame.exe
+C:\Users\admin\Desktop\snakegame\bin\Debug\net10.0\snakegame.deps.json
+C:\Users\admin\Desktop\snakegame\bin\Debug\net10.0\snakegame.runtimeconfig.json
+C:\Users\admin\Desktop\snakegame\bin\Debug\net10.0\snakegame.dll
+C:\Users\admin\Desktop\snakegame\bin\Debug\net10.0\snakegame.pdb
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\snakegame.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\snakegame.AssemblyInfoInputs.cache
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\snakegame.AssemblyInfo.cs
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\snakegame.csproj.CoreCompileInputs.cache
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\snakegame.sourcelink.json
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\snakegame.dll
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\refint\snakegame.dll
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\snakegame.pdb
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\snakegame.genruntimeconfig.cache
+C:\Users\admin\Desktop\snakegame\obj\Debug\net10.0\ref\snakegame.dll
